@@ -182,5 +182,5 @@
 "none+down+3" = "focusdir,down"
 "none+right+4" = "viewprev_have_client"
 "none+left+4" = "viewnext_have_client"
-"none+up+4" = "enteroverview"
-"none+down+4" = "leaveoverview"
+"none+up+4" = "enterworkspaceoverview"
+"none+down+4" = "leaveworkspaceoverview"
